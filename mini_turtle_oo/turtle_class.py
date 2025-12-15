@@ -12,7 +12,7 @@ class Tortuga:
         for _ in range(pasos):
             print(" "*self.position_x + "|")
         print(" "*self.position_x + "v")
-            self.position_y += 1
+        self.position_y += 1
         return self
     
     def reiniciar(self):
